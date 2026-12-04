@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, ich bin Enes 👋
 
-<!--
-**EnesGoeksal/EnesGoeksal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Open Source
 
-Here are some ideas to get you started:
+### [CapstanGimbal](https://github.com/SmialXD/CapstanGimbal)
+[![Contributor](https://img.shields.io/badge/Contributor-CapstanGimbal-2ea44f?style=for-the-badge&logo=github)](https://github.com/SmialXD/CapstanGimbal)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Zweiachsiges Gimbal mit Capstan-Seilzugantrieb, das den Sprouter einer Drohne im
+[Garrulus-Projekt](https://github.com/SmialXD/CapstanGimbal) waagerecht hält –
+für Wiederaufforstung und Waldmonitoring mit Drohnen und KI. 🌲🚁
+
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-3C8C3C?style=flat)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat&logo=ros&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
