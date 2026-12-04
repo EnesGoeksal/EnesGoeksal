@@ -6,7 +6,7 @@
 [![Contributor](https://img.shields.io/badge/Contributor-CapstanGimbal-2ea44f?style=for-the-badge&logo=github)](https://github.com/SmialXD/CapstanGimbal)
 
 Zweiachsiges Gimbal mit Capstan-Seilzugantrieb, das den Sprouter einer Drohne im
-[Garrulus-Projekt](https://github.com/SmialXD/CapstanGimbal) waagerecht hält.
+Garrulus-Projekt waagerecht hält.
 Für Wiederaufforstung und Waldmonitoring mit Drohnen und KI. 🌲🚁
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
